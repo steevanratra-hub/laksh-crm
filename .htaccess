@@ -1,0 +1,7 @@
+Options -Indexes
+ErrorDocument 403 /laksh-crm/403.php
+ErrorDocument 404 /laksh-crm/404.php
+ErrorDocument 500 /laksh-crm/500.php
+<FilesMatch "\.(env|ini|log|sql|bak|sh|exe|php\.)$">
+    Require all denied
+</FilesMatch>
